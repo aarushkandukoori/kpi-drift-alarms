@@ -87,6 +87,7 @@ In plain words:
   file download, 13 for Twitch.
 
 Full numbers with standard deviations: `results/summary_by_phase.csv`. Per run: `results/summary_by_run.csv`.
+A 3-page write-up with both figures and tables: [`note/threshold-drift-telecomts.pdf`](note/threshold-drift-telecomts.pdf).
 
 ![Trade-off](results/fig2_tradeoff.png)
 
@@ -116,7 +117,8 @@ windows (needs `pip install chronos-forecasting`; about 2 seconds per window on 
 
 - These are stand-ins, not KAC: no Chronos-2 (naive forecaster), no text branch, no contrastive training.
 - One user device on one testbed. The regime changes are separate recordings stitched together, so every
-  change is sudden. The busy recordings also sit at a different signal level than their zone.
+  change is sudden. The busy recordings sit at about the same signal level in every zone (RSRP -103 to
+  -106 dBm), so each one changes load and signal at once.
 - The anomaly windows come from separate TelecomTS recordings. Features are computed per window, so
   this matters less, but it is not the same as an anomaly inside the live stream.
 - Busy and moving segments are short (78 windows per app), so their rates are noisy.
