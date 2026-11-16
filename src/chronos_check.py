@@ -59,6 +59,9 @@ def main():
     ap.add_argument("--out", default="results/chronos_check.csv")
     ap.add_argument("--device", default="mps")
     ap.add_argument("--limit", type=int, default=0, help="only this many windows per group (smoke test)")
+    ap.add_argument("--n-ref", type=int, default=N_REF)
+    ap.add_argument("--n-cal", type=int, default=N_CAL)
+    ap.add_argument("--n-test", type=int, default=N_TEST)
     args = ap.parse_args()
     from chronos import BaseChronosPipeline
     pipe = BaseChronosPipeline.from_pretrained("amazon/chronos-2", device_map=args.device)
@@ -67,11 +70,11 @@ def main():
     groups = []
     for app in APPS:
         nA = len(normal[("A", app)])
-        groups.append(("ref", app, "A", pick(nA, N_REF, 0, 312)))
-        groups.append(("cal", app, "A", pick(nA, N_CAL, 312, 429)))
+        groups.append(("ref", app, "A", pick(nA, args.n_ref, 0, 312)))
+        groups.append(("cal", app, "A", pick(nA, args.n_cal, 312, 429)))
         for reg in REGIMES:
             n = len(normal[(reg, app)])
-            idx = pick(n, N_TEST, 429, n) if reg == "A" else pick(n, N_TEST)
+            idx = pick(n, args.n_test, 429, n) if reg == "A" else pick(n, args.n_test)
             groups.append(("test", app, reg, idx))
     for role, app, reg, idx in groups:
         if args.limit:

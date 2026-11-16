@@ -103,7 +103,8 @@ runs all 450 streams (3 feature sets x 2 detectors x 5 rules x 5 seeds x 3 apps)
 everything in `results/`. Tested with Python 3.14 on macOS.
 
 Optional: `src/chronos_check.py` redoes the residual features with Chronos-2 on a small subset of
-windows (needs `pip install chronos-forecasting`; about 2 seconds per window on a laptop).
+windows (needs `pip install chronos-forecasting`; about 2 seconds per window on a laptop). It is not
+part of the numbers above, which all use the naive forecaster.
 
 ## Files
 
