@@ -71,7 +71,7 @@ def fig_time(NA, out, scorer="LR", kinds=("R", "RL"), strats=("frozen", "periodi
             for a, b in zip(bounds[:-1], bounds[1:]):
                 sm[a:b] = pd.Series(rate[a:b]).rolling(smooth, center=True, min_periods=1).mean().to_numpy()
             ax.plot(x_hours, np.maximum(sm, 2.0), STYLE[s_], color=COLOR[s_], lw=1.5, label=STRAT_NAME[s_])
-        ax.axhline(25, color="#52514e", lw=1.0, ls=(0, (1, 2)), label="Budget: 25 per 1,000 (2.5%)")
+        ax.axhline(25, color="#52514e", lw=1.0, ls=(0, (1, 2)), label="Budget, 25 per 1,000 (2.5%)")
         ax.set_yscale("log"); ax.set_ylim(2, 1500)
         ax.set_yticks([3, 10, 25, 100, 300, 1000]); ax.set_yticklabels(["3", "10", "25", "100", "300", "1000"])
         ax.minorticks_off()
