@@ -1,0 +1,8 @@
+# tested versions (Python 3.14, macOS)
+numpy==2.5.1
+pandas==3.0.3
+scipy==1.18.0
+scikit-learn==1.9.0
+matplotlib==3.11.0
+# optional, only for src/chronos_check.py:
+# chronos-forecasting==2.3.2

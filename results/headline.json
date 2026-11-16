@@ -1,0 +1,1442 @@
+{
+ "R|LR|frozen|A": {
+  "fa_per_1000": 21.0,
+  "fa_sd": 4.7,
+  "sparse_recall": 0.738,
+  "burst_recall": 0.747
+ },
+ "R|LR|frozen|A_busy": {
+  "fa_per_1000": 23.9,
+  "fa_sd": 5.7,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|LR|frozen|B": {
+  "fa_per_1000": 151.4,
+  "fa_sd": 11.2,
+  "sparse_recall": 0.637,
+  "burst_recall": 0.782
+ },
+ "R|LR|frozen|B_busy": {
+  "fa_per_1000": 57.3,
+  "fa_sd": 27.5,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|LR|frozen|C": {
+  "fa_per_1000": 98.8,
+  "fa_sd": 5.0,
+  "sparse_recall": 0.727,
+  "burst_recall": 0.609
+ },
+ "R|LR|frozen|C_busy": {
+  "fa_per_1000": 47.9,
+  "fa_sd": 23.9,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|LR|frozen|moving": {
+  "fa_per_1000": 653.0,
+  "fa_sd": 15.5,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|LR|frozen|ALL": {
+  "fa_per_1000": 118.5,
+  "fa_sd": 5.5,
+  "sparse_recall": 0.692,
+  "burst_recall": 0.713
+ },
+ "R|LR|periodic|A": {
+  "fa_per_1000": 18.8,
+  "fa_sd": 4.6,
+  "sparse_recall": 0.662,
+  "burst_recall": 0.813
+ },
+ "R|LR|periodic|A_busy": {
+  "fa_per_1000": 15.4,
+  "fa_sd": 3.8,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|LR|periodic|B": {
+  "fa_per_1000": 20.5,
+  "fa_sd": 4.5,
+  "sparse_recall": 0.415,
+  "burst_recall": 0.6
+ },
+ "R|LR|periodic|B_busy": {
+  "fa_per_1000": 27.4,
+  "fa_sd": 2.3,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|LR|periodic|C": {
+  "fa_per_1000": 25.0,
+  "fa_sd": 4.0,
+  "sparse_recall": 0.471,
+  "burst_recall": 0.471
+ },
+ "R|LR|periodic|C_busy": {
+  "fa_per_1000": 23.1,
+  "fa_sd": 9.4,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|LR|periodic|moving": {
+  "fa_per_1000": 188.0,
+  "fa_sd": 61.3,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|LR|periodic|ALL": {
+  "fa_per_1000": 27.8,
+  "fa_sd": 3.5,
+  "sparse_recall": 0.483,
+  "burst_recall": 0.628
+ },
+ "R|LR|gated|A": {
+  "fa_per_1000": 10.6,
+  "fa_sd": 3.2,
+  "sparse_recall": 0.633,
+  "burst_recall": 0.396
+ },
+ "R|LR|gated|A_busy": {
+  "fa_per_1000": 23.9,
+  "fa_sd": 5.7,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|LR|gated|B": {
+  "fa_per_1000": 5.5,
+  "fa_sd": 2.7,
+  "sparse_recall": 0.222,
+  "burst_recall": 0.289
+ },
+ "R|LR|gated|B_busy": {
+  "fa_per_1000": 23.1,
+  "fa_sd": 3.8,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|LR|gated|C": {
+  "fa_per_1000": 2.8,
+  "fa_sd": 2.3,
+  "sparse_recall": 0.178,
+  "burst_recall": 0.173
+ },
+ "R|LR|gated|C_busy": {
+  "fa_per_1000": 12.8,
+  "fa_sd": 0.0,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|LR|gated|moving": {
+  "fa_per_1000": 29.1,
+  "fa_sd": 25.0,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|LR|gated|ALL": {
+  "fa_per_1000": 7.7,
+  "fa_sd": 1.6,
+  "sparse_recall": 0.28,
+  "burst_recall": 0.286
+ },
+ "R|LR|rolling|A": {
+  "fa_per_1000": 15.0,
+  "fa_sd": 3.2,
+  "sparse_recall": 0.581,
+  "burst_recall": 0.316
+ },
+ "R|LR|rolling|A_busy": {
+  "fa_per_1000": 18.8,
+  "fa_sd": 5.7,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|LR|rolling|B": {
+  "fa_per_1000": 15.2,
+  "fa_sd": 2.0,
+  "sparse_recall": 0.445,
+  "burst_recall": 0.404
+ },
+ "R|LR|rolling|B_busy": {
+  "fa_per_1000": 26.5,
+  "fa_sd": 3.6,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|LR|rolling|C": {
+  "fa_per_1000": 17.2,
+  "fa_sd": 3.4,
+  "sparse_recall": 0.477,
+  "burst_recall": 0.267
+ },
+ "R|LR|rolling|C_busy": {
+  "fa_per_1000": 19.7,
+  "fa_sd": 2.3,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|LR|rolling|moving": {
+  "fa_per_1000": 75.2,
+  "fa_sd": 7.8,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|LR|rolling|ALL": {
+  "fa_per_1000": 18.7,
+  "fa_sd": 2.0,
+  "sparse_recall": 0.483,
+  "burst_recall": 0.329
+ },
+ "R|LR|context|A": {
+  "fa_per_1000": 21.0,
+  "fa_sd": 4.7,
+  "sparse_recall": 0.738,
+  "burst_recall": 0.747
+ },
+ "R|LR|context|A_busy": {
+  "fa_per_1000": 27.4,
+  "fa_sd": 3.8,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|LR|context|B": {
+  "fa_per_1000": 28.4,
+  "fa_sd": 9.9,
+  "sparse_recall": 0.43,
+  "burst_recall": 0.578
+ },
+ "R|LR|context|B_busy": {
+  "fa_per_1000": 52.1,
+  "fa_sd": 48.8,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|LR|context|C": {
+  "fa_per_1000": 20.3,
+  "fa_sd": 13.3,
+  "sparse_recall": 0.447,
+  "burst_recall": 0.418
+ },
+ "R|LR|context|C_busy": {
+  "fa_per_1000": 39.3,
+  "fa_sd": 40.7,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|LR|context|moving": {
+  "fa_per_1000": 285.5,
+  "fa_sd": 56.8,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|LR|context|ALL": {
+  "fa_per_1000": 34.6,
+  "fa_sd": 10.2,
+  "sparse_recall": 0.494,
+  "burst_recall": 0.581
+ },
+ "R|IF|frozen|A": {
+  "fa_per_1000": 28.8,
+  "fa_sd": 3.6,
+  "sparse_recall": 0.281,
+  "burst_recall": 0.191
+ },
+ "R|IF|frozen|A_busy": {
+  "fa_per_1000": 46.2,
+  "fa_sd": 1.9,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|IF|frozen|B": {
+  "fa_per_1000": 60.0,
+  "fa_sd": 9.1,
+  "sparse_recall": 0.26,
+  "burst_recall": 0.316
+ },
+ "R|IF|frozen|B_busy": {
+  "fa_per_1000": 52.1,
+  "fa_sd": 1.9,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|IF|frozen|C": {
+  "fa_per_1000": 55.9,
+  "fa_sd": 3.7,
+  "sparse_recall": 0.288,
+  "burst_recall": 0.289
+ },
+ "R|IF|frozen|C_busy": {
+  "fa_per_1000": 51.3,
+  "fa_sd": 4.3,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|IF|frozen|moving": {
+  "fa_per_1000": 720.5,
+  "fa_sd": 64.4,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|IF|frozen|ALL": {
+  "fa_per_1000": 75.7,
+  "fa_sd": 7.1,
+  "sparse_recall": 0.275,
+  "burst_recall": 0.265
+ },
+ "R|IF|periodic|A": {
+  "fa_per_1000": 26.9,
+  "fa_sd": 5.3,
+  "sparse_recall": 0.176,
+  "burst_recall": 0.107
+ },
+ "R|IF|periodic|A_busy": {
+  "fa_per_1000": 43.6,
+  "fa_sd": 1.9,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|IF|periodic|B": {
+  "fa_per_1000": 43.4,
+  "fa_sd": 10.0,
+  "sparse_recall": 0.116,
+  "burst_recall": 0.293
+ },
+ "R|IF|periodic|B_busy": {
+  "fa_per_1000": 17.1,
+  "fa_sd": 3.0,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|IF|periodic|C": {
+  "fa_per_1000": 44.6,
+  "fa_sd": 6.7,
+  "sparse_recall": 0.133,
+  "burst_recall": 0.169
+ },
+ "R|IF|periodic|C_busy": {
+  "fa_per_1000": 25.6,
+  "fa_sd": 6.0,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|IF|periodic|moving": {
+  "fa_per_1000": 270.1,
+  "fa_sd": 17.5,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|IF|periodic|ALL": {
+  "fa_per_1000": 47.6,
+  "fa_sd": 5.8,
+  "sparse_recall": 0.134,
+  "burst_recall": 0.19
+ },
+ "R|IF|gated|A": {
+  "fa_per_1000": 24.4,
+  "fa_sd": 2.1,
+  "sparse_recall": 0.286,
+  "burst_recall": 0.111
+ },
+ "R|IF|gated|A_busy": {
+  "fa_per_1000": 38.5,
+  "fa_sd": 3.0,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|IF|gated|B": {
+  "fa_per_1000": 23.0,
+  "fa_sd": 5.6,
+  "sparse_recall": 0.071,
+  "burst_recall": 0.027
+ },
+ "R|IF|gated|B_busy": {
+  "fa_per_1000": 21.4,
+  "fa_sd": 20.0,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|IF|gated|C": {
+  "fa_per_1000": 12.2,
+  "fa_sd": 4.8,
+  "sparse_recall": 0.015,
+  "burst_recall": 0.018
+ },
+ "R|IF|gated|C_busy": {
+  "fa_per_1000": 13.7,
+  "fa_sd": 5.6,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|IF|gated|moving": {
+  "fa_per_1000": 97.4,
+  "fa_sd": 16.9,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|IF|gated|ALL": {
+  "fa_per_1000": 22.2,
+  "fa_sd": 4.9,
+  "sparse_recall": 0.088,
+  "burst_recall": 0.052
+ },
+ "R|IF|rolling|A": {
+  "fa_per_1000": 27.1,
+  "fa_sd": 3.9,
+  "sparse_recall": 0.252,
+  "burst_recall": 0.124
+ },
+ "R|IF|rolling|A_busy": {
+  "fa_per_1000": 29.9,
+  "fa_sd": 3.0,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|IF|rolling|B": {
+  "fa_per_1000": 27.6,
+  "fa_sd": 1.6,
+  "sparse_recall": 0.2,
+  "burst_recall": 0.222
+ },
+ "R|IF|rolling|B_busy": {
+  "fa_per_1000": 34.2,
+  "fa_sd": 5.2,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|IF|rolling|C": {
+  "fa_per_1000": 28.5,
+  "fa_sd": 1.7,
+  "sparse_recall": 0.217,
+  "burst_recall": 0.204
+ },
+ "R|IF|rolling|C_busy": {
+  "fa_per_1000": 23.1,
+  "fa_sd": 3.8,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|IF|rolling|moving": {
+  "fa_per_1000": 146.2,
+  "fa_sd": 18.5,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|IF|rolling|ALL": {
+  "fa_per_1000": 32.1,
+  "fa_sd": 1.6,
+  "sparse_recall": 0.217,
+  "burst_recall": 0.184
+ },
+ "R|IF|context|A": {
+  "fa_per_1000": 28.8,
+  "fa_sd": 3.6,
+  "sparse_recall": 0.281,
+  "burst_recall": 0.191
+ },
+ "R|IF|context|A_busy": {
+  "fa_per_1000": 44.4,
+  "fa_sd": 3.8,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|IF|context|B": {
+  "fa_per_1000": 43.3,
+  "fa_sd": 21.1,
+  "sparse_recall": 0.191,
+  "burst_recall": 0.178
+ },
+ "R|IF|context|B_busy": {
+  "fa_per_1000": 35.0,
+  "fa_sd": 5.6,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|IF|context|C": {
+  "fa_per_1000": 25.3,
+  "fa_sd": 3.8,
+  "sparse_recall": 0.194,
+  "burst_recall": 0.169
+ },
+ "R|IF|context|C_busy": {
+  "fa_per_1000": 29.9,
+  "fa_sd": 0.0,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|IF|context|moving": {
+  "fa_per_1000": 360.7,
+  "fa_sd": 15.0,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "R|IF|context|ALL": {
+  "fa_per_1000": 45.1,
+  "fa_sd": 7.7,
+  "sparse_recall": 0.209,
+  "burst_recall": 0.179
+ },
+ "L|LR|frozen|A": {
+  "fa_per_1000": 176.3,
+  "fa_sd": 22.2,
+  "sparse_recall": 0.919,
+  "burst_recall": 0.987
+ },
+ "L|LR|frozen|A_busy": {
+  "fa_per_1000": 13.7,
+  "fa_sd": 9.3,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|LR|frozen|B": {
+  "fa_per_1000": 3.0,
+  "fa_sd": 2.0,
+  "sparse_recall": 0.462,
+  "burst_recall": 0.613
+ },
+ "L|LR|frozen|B_busy": {
+  "fa_per_1000": 20.5,
+  "fa_sd": 9.3,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|LR|frozen|C": {
+  "fa_per_1000": 1.7,
+  "fa_sd": 0.6,
+  "sparse_recall": 0.525,
+  "burst_recall": 0.436
+ },
+ "L|LR|frozen|C_busy": {
+  "fa_per_1000": 8.5,
+  "fa_sd": 3.0,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|LR|frozen|moving": {
+  "fa_per_1000": 58.1,
+  "fa_sd": 45.8,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|LR|frozen|ALL": {
+  "fa_per_1000": 33.1,
+  "fa_sd": 5.2,
+  "sparse_recall": 0.572,
+  "burst_recall": 0.679
+ },
+ "L|LR|periodic|A": {
+  "fa_per_1000": 26.5,
+  "fa_sd": 4.2,
+  "sparse_recall": 0.795,
+  "burst_recall": 0.947
+ },
+ "L|LR|periodic|A_busy": {
+  "fa_per_1000": 0.0,
+  "fa_sd": 0.0,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|LR|periodic|B": {
+  "fa_per_1000": 42.3,
+  "fa_sd": 16.9,
+  "sparse_recall": 0.46,
+  "burst_recall": 0.707
+ },
+ "L|LR|periodic|B_busy": {
+  "fa_per_1000": 16.2,
+  "fa_sd": 9.3,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|LR|periodic|C": {
+  "fa_per_1000": 22.4,
+  "fa_sd": 7.6,
+  "sparse_recall": 0.555,
+  "burst_recall": 0.533
+ },
+ "L|LR|periodic|C_busy": {
+  "fa_per_1000": 28.2,
+  "fa_sd": 14.0,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|LR|periodic|moving": {
+  "fa_per_1000": 127.4,
+  "fa_sd": 79.5,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|LR|periodic|ALL": {
+  "fa_per_1000": 32.9,
+  "fa_sd": 7.7,
+  "sparse_recall": 0.561,
+  "burst_recall": 0.729
+ },
+ "L|LR|gated|A": {
+  "fa_per_1000": 12.7,
+  "fa_sd": 3.4,
+  "sparse_recall": 0.671,
+  "burst_recall": 0.458
+ },
+ "L|LR|gated|A_busy": {
+  "fa_per_1000": 1.7,
+  "fa_sd": 2.3,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|LR|gated|B": {
+  "fa_per_1000": 0.0,
+  "fa_sd": 0.0,
+  "sparse_recall": 0.209,
+  "burst_recall": 0.267
+ },
+ "L|LR|gated|B_busy": {
+  "fa_per_1000": 7.7,
+  "fa_sd": 1.9,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|LR|gated|C": {
+  "fa_per_1000": 0.3,
+  "fa_sd": 0.6,
+  "sparse_recall": 0.265,
+  "burst_recall": 0.178
+ },
+ "L|LR|gated|C_busy": {
+  "fa_per_1000": 0.0,
+  "fa_sd": 0.0,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|LR|gated|moving": {
+  "fa_per_1000": 0.9,
+  "fa_sd": 1.9,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|LR|gated|ALL": {
+  "fa_per_1000": 2.5,
+  "fa_sd": 0.4,
+  "sparse_recall": 0.317,
+  "burst_recall": 0.301
+ },
+ "L|LR|rolling|A": {
+  "fa_per_1000": 18.8,
+  "fa_sd": 2.3,
+  "sparse_recall": 0.714,
+  "burst_recall": 0.427
+ },
+ "L|LR|rolling|A_busy": {
+  "fa_per_1000": 0.9,
+  "fa_sd": 1.9,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|LR|rolling|B": {
+  "fa_per_1000": 14.1,
+  "fa_sd": 3.2,
+  "sparse_recall": 0.475,
+  "burst_recall": 0.427
+ },
+ "L|LR|rolling|B_busy": {
+  "fa_per_1000": 23.1,
+  "fa_sd": 11.1,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|LR|rolling|C": {
+  "fa_per_1000": 12.5,
+  "fa_sd": 2.6,
+  "sparse_recall": 0.561,
+  "burst_recall": 0.298
+ },
+ "L|LR|rolling|C_busy": {
+  "fa_per_1000": 27.4,
+  "fa_sd": 11.1,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|LR|rolling|moving": {
+  "fa_per_1000": 89.7,
+  "fa_sd": 27.0,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|LR|rolling|ALL": {
+  "fa_per_1000": 17.2,
+  "fa_sd": 1.7,
+  "sparse_recall": 0.554,
+  "burst_recall": 0.384
+ },
+ "L|LR|context|A": {
+  "fa_per_1000": 176.3,
+  "fa_sd": 22.2,
+  "sparse_recall": 0.919,
+  "burst_recall": 0.987
+ },
+ "L|LR|context|A_busy": {
+  "fa_per_1000": 18.8,
+  "fa_sd": 13.7,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|LR|context|B": {
+  "fa_per_1000": 236.4,
+  "fa_sd": 63.9,
+  "sparse_recall": 0.733,
+  "burst_recall": 0.836
+ },
+ "L|LR|context|B_busy": {
+  "fa_per_1000": 129.1,
+  "fa_sd": 89.9,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|LR|context|C": {
+  "fa_per_1000": 83.4,
+  "fa_sd": 73.9,
+  "sparse_recall": 0.613,
+  "burst_recall": 0.404
+ },
+ "L|LR|context|C_busy": {
+  "fa_per_1000": 115.4,
+  "fa_sd": 92.2,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|LR|context|moving": {
+  "fa_per_1000": 155.6,
+  "fa_sd": 102.9,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|LR|context|ALL": {
+  "fa_per_1000": 154.7,
+  "fa_sd": 13.8,
+  "sparse_recall": 0.718,
+  "burst_recall": 0.742
+ },
+ "L|IF|frozen|A": {
+  "fa_per_1000": 50.8,
+  "fa_sd": 14.5,
+  "sparse_recall": 0.443,
+  "burst_recall": 0.356
+ },
+ "L|IF|frozen|A_busy": {
+  "fa_per_1000": 115.4,
+  "fa_sd": 37.3,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|IF|frozen|B": {
+  "fa_per_1000": 148.0,
+  "fa_sd": 37.4,
+  "sparse_recall": 0.495,
+  "burst_recall": 0.533
+ },
+ "L|IF|frozen|B_busy": {
+  "fa_per_1000": 135.9,
+  "fa_sd": 72.4,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|IF|frozen|C": {
+  "fa_per_1000": 153.5,
+  "fa_sd": 43.0,
+  "sparse_recall": 0.467,
+  "burst_recall": 0.431
+ },
+ "L|IF|frozen|C_busy": {
+  "fa_per_1000": 216.2,
+  "fa_sd": 38.1,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|IF|frozen|moving": {
+  "fa_per_1000": 793.2,
+  "fa_sd": 80.3,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|IF|frozen|ALL": {
+  "fa_per_1000": 158.0,
+  "fa_sd": 36.1,
+  "sparse_recall": 0.474,
+  "burst_recall": 0.44
+ },
+ "L|IF|periodic|A": {
+  "fa_per_1000": 35.0,
+  "fa_sd": 18.9,
+  "sparse_recall": 0.3,
+  "burst_recall": 0.262
+ },
+ "L|IF|periodic|A_busy": {
+  "fa_per_1000": 135.9,
+  "fa_sd": 25.9,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|IF|periodic|B": {
+  "fa_per_1000": 65.1,
+  "fa_sd": 16.3,
+  "sparse_recall": 0.239,
+  "burst_recall": 0.458
+ },
+ "L|IF|periodic|B_busy": {
+  "fa_per_1000": 153.8,
+  "fa_sd": 109.4,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|IF|periodic|C": {
+  "fa_per_1000": 53.5,
+  "fa_sd": 12.3,
+  "sparse_recall": 0.271,
+  "burst_recall": 0.351
+ },
+ "L|IF|periodic|C_busy": {
+  "fa_per_1000": 43.6,
+  "fa_sd": 48.9,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|IF|periodic|moving": {
+  "fa_per_1000": 164.1,
+  "fa_sd": 75.0,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|IF|periodic|ALL": {
+  "fa_per_1000": 64.6,
+  "fa_sd": 8.6,
+  "sparse_recall": 0.263,
+  "burst_recall": 0.357
+ },
+ "L|IF|gated|A": {
+  "fa_per_1000": 13.1,
+  "fa_sd": 4.2,
+  "sparse_recall": 0.338,
+  "burst_recall": 0.151
+ },
+ "L|IF|gated|A_busy": {
+  "fa_per_1000": 48.7,
+  "fa_sd": 4.9,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|IF|gated|B": {
+  "fa_per_1000": 16.9,
+  "fa_sd": 9.0,
+  "sparse_recall": 0.123,
+  "burst_recall": 0.124
+ },
+ "L|IF|gated|B_busy": {
+  "fa_per_1000": 13.7,
+  "fa_sd": 9.7,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|IF|gated|C": {
+  "fa_per_1000": 15.0,
+  "fa_sd": 3.0,
+  "sparse_recall": 0.103,
+  "burst_recall": 0.027
+ },
+ "L|IF|gated|C_busy": {
+  "fa_per_1000": 3.4,
+  "fa_sd": 3.6,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|IF|gated|moving": {
+  "fa_per_1000": 47.0,
+  "fa_sd": 28.5,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|IF|gated|ALL": {
+  "fa_per_1000": 17.2,
+  "fa_sd": 3.3,
+  "sparse_recall": 0.154,
+  "burst_recall": 0.101
+ },
+ "L|IF|rolling|A": {
+  "fa_per_1000": 13.1,
+  "fa_sd": 1.4,
+  "sparse_recall": 0.352,
+  "burst_recall": 0.2
+ },
+ "L|IF|rolling|A_busy": {
+  "fa_per_1000": 47.0,
+  "fa_sd": 12.1,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|IF|rolling|B": {
+  "fa_per_1000": 29.0,
+  "fa_sd": 3.5,
+  "sparse_recall": 0.305,
+  "burst_recall": 0.253
+ },
+ "L|IF|rolling|B_busy": {
+  "fa_per_1000": 23.1,
+  "fa_sd": 6.5,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|IF|rolling|C": {
+  "fa_per_1000": 27.5,
+  "fa_sd": 4.0,
+  "sparse_recall": 0.308,
+  "burst_recall": 0.28
+ },
+ "L|IF|rolling|C_busy": {
+  "fa_per_1000": 18.8,
+  "fa_sd": 2.3,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|IF|rolling|moving": {
+  "fa_per_1000": 112.0,
+  "fa_sd": 11.1,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|IF|rolling|ALL": {
+  "fa_per_1000": 28.9,
+  "fa_sd": 2.9,
+  "sparse_recall": 0.315,
+  "burst_recall": 0.244
+ },
+ "L|IF|context|A": {
+  "fa_per_1000": 50.8,
+  "fa_sd": 14.5,
+  "sparse_recall": 0.443,
+  "burst_recall": 0.356
+ },
+ "L|IF|context|A_busy": {
+  "fa_per_1000": 97.4,
+  "fa_sd": 24.1,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|IF|context|B": {
+  "fa_per_1000": 70.8,
+  "fa_sd": 23.5,
+  "sparse_recall": 0.32,
+  "burst_recall": 0.369
+ },
+ "L|IF|context|B_busy": {
+  "fa_per_1000": 98.3,
+  "fa_sd": 73.3,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|IF|context|C": {
+  "fa_per_1000": 18.1,
+  "fa_sd": 5.4,
+  "sparse_recall": 0.277,
+  "burst_recall": 0.222
+ },
+ "L|IF|context|C_busy": {
+  "fa_per_1000": 12.0,
+  "fa_sd": 1.9,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|IF|context|moving": {
+  "fa_per_1000": 164.1,
+  "fa_sd": 26.8,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "L|IF|context|ALL": {
+  "fa_per_1000": 52.2,
+  "fa_sd": 10.7,
+  "sparse_recall": 0.325,
+  "burst_recall": 0.316
+ },
+ "RL|LR|frozen|A": {
+  "fa_per_1000": 99.8,
+  "fa_sd": 6.8,
+  "sparse_recall": 0.952,
+  "burst_recall": 0.991
+ },
+ "RL|LR|frozen|A_busy": {
+  "fa_per_1000": 14.5,
+  "fa_sd": 2.3,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|LR|frozen|B": {
+  "fa_per_1000": 4.0,
+  "fa_sd": 1.2,
+  "sparse_recall": 0.417,
+  "burst_recall": 0.56
+ },
+ "RL|LR|frozen|B_busy": {
+  "fa_per_1000": 43.6,
+  "fa_sd": 19.9,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|LR|frozen|C": {
+  "fa_per_1000": 4.3,
+  "fa_sd": 1.0,
+  "sparse_recall": 0.46,
+  "burst_recall": 0.413
+ },
+ "RL|LR|frozen|C_busy": {
+  "fa_per_1000": 29.9,
+  "fa_sd": 12.5,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|LR|frozen|moving": {
+  "fa_per_1000": 319.7,
+  "fa_sd": 44.7,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|LR|frozen|ALL": {
+  "fa_per_1000": 33.0,
+  "fa_sd": 2.8,
+  "sparse_recall": 0.533,
+  "burst_recall": 0.655
+ },
+ "RL|LR|periodic|A": {
+  "fa_per_1000": 19.9,
+  "fa_sd": 9.5,
+  "sparse_recall": 0.795,
+  "burst_recall": 0.973
+ },
+ "RL|LR|periodic|A_busy": {
+  "fa_per_1000": 13.7,
+  "fa_sd": 1.9,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|LR|periodic|B": {
+  "fa_per_1000": 24.9,
+  "fa_sd": 12.9,
+  "sparse_recall": 0.445,
+  "burst_recall": 0.68
+ },
+ "RL|LR|periodic|B_busy": {
+  "fa_per_1000": 31.6,
+  "fa_sd": 11.1,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|LR|periodic|C": {
+  "fa_per_1000": 17.7,
+  "fa_sd": 7.2,
+  "sparse_recall": 0.488,
+  "burst_recall": 0.511
+ },
+ "RL|LR|periodic|C_busy": {
+  "fa_per_1000": 36.8,
+  "fa_sd": 17.3,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|LR|periodic|moving": {
+  "fa_per_1000": 160.7,
+  "fa_sd": 85.0,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|LR|periodic|ALL": {
+  "fa_per_1000": 26.6,
+  "fa_sd": 7.2,
+  "sparse_recall": 0.527,
+  "burst_recall": 0.721
+ },
+ "RL|LR|gated|A": {
+  "fa_per_1000": 12.7,
+  "fa_sd": 4.4,
+  "sparse_recall": 0.738,
+  "burst_recall": 0.4
+ },
+ "RL|LR|gated|A_busy": {
+  "fa_per_1000": 12.8,
+  "fa_sd": 0.0,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|LR|gated|B": {
+  "fa_per_1000": 0.3,
+  "fa_sd": 0.2,
+  "sparse_recall": 0.174,
+  "burst_recall": 0.222
+ },
+ "RL|LR|gated|B_busy": {
+  "fa_per_1000": 18.8,
+  "fa_sd": 3.8,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|LR|gated|C": {
+  "fa_per_1000": 1.5,
+  "fa_sd": 0.4,
+  "sparse_recall": 0.209,
+  "burst_recall": 0.196
+ },
+ "RL|LR|gated|C_busy": {
+  "fa_per_1000": 12.8,
+  "fa_sd": 0.0,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|LR|gated|moving": {
+  "fa_per_1000": 23.1,
+  "fa_sd": 18.0,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|LR|gated|ALL": {
+  "fa_per_1000": 5.0,
+  "fa_sd": 1.2,
+  "sparse_recall": 0.292,
+  "burst_recall": 0.273
+ },
+ "RL|LR|rolling|A": {
+  "fa_per_1000": 20.8,
+  "fa_sd": 5.2,
+  "sparse_recall": 0.719,
+  "burst_recall": 0.342
+ },
+ "RL|LR|rolling|A_busy": {
+  "fa_per_1000": 12.8,
+  "fa_sd": 0.0,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|LR|rolling|B": {
+  "fa_per_1000": 13.4,
+  "fa_sd": 2.8,
+  "sparse_recall": 0.469,
+  "burst_recall": 0.369
+ },
+ "RL|LR|rolling|B_busy": {
+  "fa_per_1000": 32.5,
+  "fa_sd": 4.9,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|LR|rolling|C": {
+  "fa_per_1000": 12.8,
+  "fa_sd": 2.6,
+  "sparse_recall": 0.514,
+  "burst_recall": 0.276
+ },
+ "RL|LR|rolling|C_busy": {
+  "fa_per_1000": 26.5,
+  "fa_sd": 9.7,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|LR|rolling|moving": {
+  "fa_per_1000": 79.5,
+  "fa_sd": 6.5,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|LR|rolling|ALL": {
+  "fa_per_1000": 17.8,
+  "fa_sd": 1.6,
+  "sparse_recall": 0.533,
+  "burst_recall": 0.329
+ },
+ "RL|LR|context|A": {
+  "fa_per_1000": 99.8,
+  "fa_sd": 6.8,
+  "sparse_recall": 0.952,
+  "burst_recall": 0.991
+ },
+ "RL|LR|context|A_busy": {
+  "fa_per_1000": 16.2,
+  "fa_sd": 4.7,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|LR|context|B": {
+  "fa_per_1000": 116.1,
+  "fa_sd": 35.8,
+  "sparse_recall": 0.563,
+  "burst_recall": 0.702
+ },
+ "RL|LR|context|B_busy": {
+  "fa_per_1000": 127.4,
+  "fa_sd": 69.1,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|LR|context|C": {
+  "fa_per_1000": 20.7,
+  "fa_sd": 13.9,
+  "sparse_recall": 0.523,
+  "burst_recall": 0.373
+ },
+ "RL|LR|context|C_busy": {
+  "fa_per_1000": 92.3,
+  "fa_sd": 69.3,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|LR|context|moving": {
+  "fa_per_1000": 159.0,
+  "fa_sd": 28.4,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|LR|context|ALL": {
+  "fa_per_1000": 77.6,
+  "fa_sd": 12.8,
+  "sparse_recall": 0.618,
+  "burst_recall": 0.689
+ },
+ "RL|IF|frozen|A": {
+  "fa_per_1000": 31.2,
+  "fa_sd": 5.4,
+  "sparse_recall": 0.324,
+  "burst_recall": 0.213
+ },
+ "RL|IF|frozen|A_busy": {
+  "fa_per_1000": 50.4,
+  "fa_sd": 5.6,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|IF|frozen|B": {
+  "fa_per_1000": 71.8,
+  "fa_sd": 10.8,
+  "sparse_recall": 0.327,
+  "burst_recall": 0.431
+ },
+ "RL|IF|frozen|B_busy": {
+  "fa_per_1000": 51.3,
+  "fa_sd": 4.3,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|IF|frozen|C": {
+  "fa_per_1000": 63.1,
+  "fa_sd": 9.3,
+  "sparse_recall": 0.335,
+  "burst_recall": 0.338
+ },
+ "RL|IF|frozen|C_busy": {
+  "fa_per_1000": 47.0,
+  "fa_sd": 6.8,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|IF|frozen|moving": {
+  "fa_per_1000": 791.5,
+  "fa_sd": 42.9,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|IF|frozen|ALL": {
+  "fa_per_1000": 85.2,
+  "fa_sd": 9.7,
+  "sparse_recall": 0.33,
+  "burst_recall": 0.327
+ },
+ "RL|IF|periodic|A": {
+  "fa_per_1000": 29.5,
+  "fa_sd": 14.4,
+  "sparse_recall": 0.19,
+  "burst_recall": 0.138
+ },
+ "RL|IF|periodic|A_busy": {
+  "fa_per_1000": 52.1,
+  "fa_sd": 6.3,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|IF|periodic|B": {
+  "fa_per_1000": 47.5,
+  "fa_sd": 12.6,
+  "sparse_recall": 0.151,
+  "burst_recall": 0.391
+ },
+ "RL|IF|periodic|B_busy": {
+  "fa_per_1000": 14.5,
+  "fa_sd": 7.2,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|IF|periodic|C": {
+  "fa_per_1000": 42.3,
+  "fa_sd": 8.7,
+  "sparse_recall": 0.155,
+  "burst_recall": 0.191
+ },
+ "RL|IF|periodic|C_busy": {
+  "fa_per_1000": 24.8,
+  "fa_sd": 5.6,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|IF|periodic|moving": {
+  "fa_per_1000": 232.5,
+  "fa_sd": 27.5,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|IF|periodic|ALL": {
+  "fa_per_1000": 47.5,
+  "fa_sd": 8.0,
+  "sparse_recall": 0.16,
+  "burst_recall": 0.24
+ },
+ "RL|IF|gated|A": {
+  "fa_per_1000": 23.9,
+  "fa_sd": 1.8,
+  "sparse_recall": 0.324,
+  "burst_recall": 0.156
+ },
+ "RL|IF|gated|A_busy": {
+  "fa_per_1000": 40.2,
+  "fa_sd": 3.8,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|IF|gated|B": {
+  "fa_per_1000": 21.3,
+  "fa_sd": 4.8,
+  "sparse_recall": 0.062,
+  "burst_recall": 0.04
+ },
+ "RL|IF|gated|B_busy": {
+  "fa_per_1000": 24.8,
+  "fa_sd": 7.6,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|IF|gated|C": {
+  "fa_per_1000": 14.5,
+  "fa_sd": 3.2,
+  "sparse_recall": 0.03,
+  "burst_recall": 0.044
+ },
+ "RL|IF|gated|C_busy": {
+  "fa_per_1000": 11.1,
+  "fa_sd": 4.9,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|IF|gated|moving": {
+  "fa_per_1000": 76.1,
+  "fa_sd": 18.5,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|IF|gated|ALL": {
+  "fa_per_1000": 21.7,
+  "fa_sd": 3.0,
+  "sparse_recall": 0.097,
+  "burst_recall": 0.08
+ },
+ "RL|IF|rolling|A": {
+  "fa_per_1000": 23.5,
+  "fa_sd": 4.0,
+  "sparse_recall": 0.257,
+  "burst_recall": 0.156
+ },
+ "RL|IF|rolling|A_busy": {
+  "fa_per_1000": 30.8,
+  "fa_sd": 3.6,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|IF|rolling|B": {
+  "fa_per_1000": 27.1,
+  "fa_sd": 2.0,
+  "sparse_recall": 0.239,
+  "burst_recall": 0.262
+ },
+ "RL|IF|rolling|B_busy": {
+  "fa_per_1000": 27.4,
+  "fa_sd": 3.8,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|IF|rolling|C": {
+  "fa_per_1000": 26.4,
+  "fa_sd": 2.6,
+  "sparse_recall": 0.232,
+  "burst_recall": 0.209
+ },
+ "RL|IF|rolling|C_busy": {
+  "fa_per_1000": 24.8,
+  "fa_sd": 8.8,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|IF|rolling|moving": {
+  "fa_per_1000": 144.4,
+  "fa_sd": 18.0,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|IF|rolling|ALL": {
+  "fa_per_1000": 30.5,
+  "fa_sd": 1.7,
+  "sparse_recall": 0.239,
+  "burst_recall": 0.209
+ },
+ "RL|IF|context|A": {
+  "fa_per_1000": 31.2,
+  "fa_sd": 5.4,
+  "sparse_recall": 0.324,
+  "burst_recall": 0.213
+ },
+ "RL|IF|context|A_busy": {
+  "fa_per_1000": 42.7,
+  "fa_sd": 4.3,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|IF|context|B": {
+  "fa_per_1000": 44.5,
+  "fa_sd": 19.3,
+  "sparse_recall": 0.237,
+  "burst_recall": 0.271
+ },
+ "RL|IF|context|B_busy": {
+  "fa_per_1000": 34.2,
+  "fa_sd": 5.2,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|IF|context|C": {
+  "fa_per_1000": 28.3,
+  "fa_sd": 8.1,
+  "sparse_recall": 0.228,
+  "burst_recall": 0.2
+ },
+ "RL|IF|context|C_busy": {
+  "fa_per_1000": 27.4,
+  "fa_sd": 3.8,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|IF|context|moving": {
+  "fa_per_1000": 342.7,
+  "fa_sd": 39.2,
+  "sparse_recall": null,
+  "burst_recall": null
+ },
+ "RL|IF|context|ALL": {
+  "fa_per_1000": 46.1,
+  "fa_sd": 10.3,
+  "sparse_recall": 0.249,
+  "burst_recall": 0.228
+ }
+}
