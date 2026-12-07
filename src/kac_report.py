@@ -27,7 +27,7 @@ LOADS = ["normal load, DL PRB use under 30%", "normal load, DL PRB use 30% and u
 # colorblind-safe slots, KAC full = strongest
 LINES = [("KAC full model (V3)", "kac|V3", "#2a78d6", "-", 2.0),
          ("KAC residual-only (V1)", "kac|V1", "#eb6834", "--", 1.6),
-         ("Stand-in: residual features + LR (Nov 15)", "old|R", "#0b0b0b", "-.", 1.3)]
+         ("Stand-in, residual features + LR (Nov 15)", "old|R", "#0b0b0b", "-.", 1.3)]
 
 
 def phase_rows(P, Pold, src, k, strategy="frozen"):

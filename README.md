@@ -130,7 +130,7 @@ Share of anomalies caught at that threshold, and AUROC, by zone (Zone A / B / C)
 False alarms per 1,000 normal windows by zone and load, frozen threshold, given as KAC full model /
 residual stand-in / residual + level stand-in. "Busy" is the dataset's congested recording (about 52% DL PRB
 use, against about 22% in the others). In the normal-load recordings DL PRB use is set by the app, so the
-30%-and-up bucket is the file download and the under-30% bucket is the two video apps.
+30%-and-up bucket is the file download and the under-30% bucket is mostly the two video apps.
 
 | Zone | Normal load, DL PRB use under 30% | Normal load, DL PRB use 30% and up | Busy recording |
 |---|---|---|---|
