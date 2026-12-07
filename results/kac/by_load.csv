@@ -1,0 +1,45 @@
+model,zone,load,n_normal_per_seed,fa_per_1000_mean,fa_per_1000_sd
+KAC full (V3),A,busy recording,234.00,2.56,3.82
+KAC full (V3),A,"normal load, DL PRB use 30% and up",313.00,118.21,16.45
+KAC full (V3),A,"normal load, DL PRB use under 30%",743.00,48.18,14.32
+KAC full (V3),B,busy recording,234.00,12.82,4.27
+KAC full (V3),B,"normal load, DL PRB use 30% and up",640.00,0.94,0.86
+KAC full (V3),B,"normal load, DL PRB use under 30%",1703.00,1.06,1.78
+KAC full (V3),C,busy recording,234.00,3.42,1.91
+KAC full (V3),C,"normal load, DL PRB use 30% and up",697.00,0.86,1.92
+KAC full (V3),C,"normal load, DL PRB use under 30%",1646.00,2.19,0.92
+KAC full (V3),moving,"normal load, DL PRB use 30% and up",77.00,44.16,28.45
+KAC full (V3),moving,"normal load, DL PRB use under 30%",157.00,57.32,42.25
+KAC residual-only (V1),A,busy recording,234.00,7.69,4.68
+KAC residual-only (V1),A,"normal load, DL PRB use 30% and up",313.00,47.92,42.57
+KAC residual-only (V1),A,"normal load, DL PRB use under 30%",743.00,53.30,11.36
+KAC residual-only (V1),B,busy recording,234.00,15.38,4.87
+KAC residual-only (V1),B,"normal load, DL PRB use 30% and up",640.00,0.31,0.70
+KAC residual-only (V1),B,"normal load, DL PRB use under 30%",1703.00,0.12,0.26
+KAC residual-only (V1),C,busy recording,234.00,11.97,4.68
+KAC residual-only (V1),C,"normal load, DL PRB use 30% and up",697.00,0.86,0.79
+KAC residual-only (V1),C,"normal load, DL PRB use under 30%",1646.00,2.07,0.69
+KAC residual-only (V1),moving,"normal load, DL PRB use 30% and up",77.00,57.14,7.11
+KAC residual-only (V1),moving,"normal load, DL PRB use under 30%",157.00,101.91,54.42
+Stand-in R + LR,A,busy recording,234.00,23.93,5.73
+Stand-in R + LR,A,"normal load, DL PRB use 30% and up",313.00,14.70,6.63
+Stand-in R + LR,A,"normal load, DL PRB use under 30%",743.00,23.69,6.43
+Stand-in R + LR,B,busy recording,234.00,57.26,27.46
+Stand-in R + LR,B,"normal load, DL PRB use 30% and up",640.00,20.62,2.04
+Stand-in R + LR,B,"normal load, DL PRB use under 30%",1703.00,200.59,15.94
+Stand-in R + LR,C,busy recording,234.00,47.86,23.87
+Stand-in R + LR,C,"normal load, DL PRB use 30% and up",697.00,55.95,5.46
+Stand-in R + LR,C,"normal load, DL PRB use under 30%",1646.00,116.89,6.08
+Stand-in R + LR,moving,"normal load, DL PRB use 30% and up",77.00,366.23,46.28
+Stand-in R + LR,moving,"normal load, DL PRB use under 30%",157.00,793.63,3.49
+Stand-in RL + LR,A,busy recording,234.00,14.53,2.34
+Stand-in RL + LR,A,"normal load, DL PRB use 30% and up",313.00,200.00,34.38
+Stand-in RL + LR,A,"normal load, DL PRB use under 30%",743.00,57.60,10.83
+Stand-in RL + LR,B,busy recording,234.00,43.59,19.91
+Stand-in RL + LR,B,"normal load, DL PRB use 30% and up",640.00,3.44,2.04
+Stand-in RL + LR,B,"normal load, DL PRB use under 30%",1703.00,4.23,1.20
+Stand-in RL + LR,C,busy recording,234.00,29.91,12.46
+Stand-in RL + LR,C,"normal load, DL PRB use 30% and up",697.00,3.16,1.87
+Stand-in RL + LR,C,"normal load, DL PRB use under 30%",1646.00,4.74,0.79
+Stand-in RL + LR,moving,"normal load, DL PRB use 30% and up",77.00,83.12,11.62
+Stand-in RL + LR,moving,"normal load, DL PRB use under 30%",157.00,435.67,63.95

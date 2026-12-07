@@ -1,0 +1,97 @@
+model,app,phase,n_normal_all_seeds,fa_per_1000
+KAC full (V3),File,A,1760,112.50
+KAC full (V3),File,ALL,11130,21.38
+KAC full (V3),File,A_busy,390,2.56
+KAC full (V3),File,B,3905,1.28
+KAC full (V3),File,B_busy,390,30.77
+KAC full (V3),File,C,3905,1.02
+KAC full (V3),File,C_busy,390,2.56
+KAC full (V3),File,moving,390,43.59
+KAC full (V3),Twitch,A,1760,61.93
+KAC full (V3),Twitch,ALL,11130,10.15
+KAC full (V3),Twitch,A_busy,390,0.00
+KAC full (V3),Twitch,B,3905,0.00
+KAC full (V3),Twitch,B_busy,390,0.00
+KAC full (V3),Twitch,C,3905,0.00
+KAC full (V3),Twitch,C_busy,390,0.00
+KAC full (V3),Twitch,moving,390,10.26
+KAC full (V3),YouTube,A,1760,32.39
+KAC full (V3),YouTube,ALL,11130,11.68
+KAC full (V3),YouTube,A_busy,390,5.13
+KAC full (V3),YouTube,B,3905,1.79
+KAC full (V3),YouTube,B_busy,390,7.69
+KAC full (V3),YouTube,C,3905,4.35
+KAC full (V3),YouTube,C_busy,390,7.69
+KAC full (V3),YouTube,moving,390,105.13
+KAC residual-only (V1),File,A,1760,42.61
+KAC residual-only (V1),File,ALL,11130,11.41
+KAC residual-only (V1),File,A_busy,390,10.26
+KAC residual-only (V1),File,B,3905,0.51
+KAC residual-only (V1),File,B_busy,390,38.46
+KAC residual-only (V1),File,C,3905,1.28
+KAC residual-only (V1),File,C_busy,390,10.26
+KAC residual-only (V1),File,moving,390,56.41
+KAC residual-only (V1),Twitch,A,1760,74.43
+KAC residual-only (V1),Twitch,ALL,11130,13.12
+KAC residual-only (V1),Twitch,A_busy,390,5.13
+KAC residual-only (V1),Twitch,B,3905,0.00
+KAC residual-only (V1),Twitch,B_busy,390,0.00
+KAC residual-only (V1),Twitch,C,3905,0.00
+KAC residual-only (V1),Twitch,C_busy,390,15.38
+KAC residual-only (V1),Twitch,moving,390,17.95
+KAC residual-only (V1),YouTube,A,1760,38.07
+KAC residual-only (V1),YouTube,ALL,11130,14.82
+KAC residual-only (V1),YouTube,A_busy,390,7.69
+KAC residual-only (V1),YouTube,B,3905,0.00
+KAC residual-only (V1),YouTube,B_busy,390,7.69
+KAC residual-only (V1),YouTube,C,3905,3.84
+KAC residual-only (V1),YouTube,C_busy,390,10.26
+KAC residual-only (V1),YouTube,moving,390,187.18
+Stand-in R + LR,File,A,1760,20.45
+Stand-in R + LR,File,ALL,11130,60.65
+Stand-in R + LR,File,A_busy,390,30.77
+Stand-in R + LR,File,B,3905,25.10
+Stand-in R + LR,File,B_busy,390,115.38
+Stand-in R + LR,File,C,3905,76.31
+Stand-in R + LR,File,C_busy,390,102.56
+Stand-in R + LR,File,moving,390,374.36
+Stand-in R + LR,Twitch,A,1760,42.05
+Stand-in R + LR,Twitch,ALL,11130,39.89
+Stand-in R + LR,Twitch,A_busy,390,12.82
+Stand-in R + LR,Twitch,B,3905,12.55
+Stand-in R + LR,Twitch,B_busy,390,17.95
+Stand-in R + LR,Twitch,C,3905,15.88
+Stand-in R + LR,Twitch,C_busy,390,17.95
+Stand-in R + LR,Twitch,moving,390,615.38
+Stand-in R + LR,YouTube,A,1760,0.57
+Stand-in R + LR,YouTube,ALL,11130,254.99
+Stand-in R + LR,YouTube,A_busy,390,28.21
+Stand-in R + LR,YouTube,B,3905,416.65
+Stand-in R + LR,YouTube,B_busy,390,38.46
+Stand-in R + LR,YouTube,C,3905,204.10
+Stand-in R + LR,YouTube,C_busy,390,23.08
+Stand-in R + LR,YouTube,moving,390,969.23
+Stand-in RL + LR,File,A,1760,257.39
+Stand-in RL + LR,File,ALL,11130,53.64
+Stand-in RL + LR,File,A_busy,390,17.95
+Stand-in RL + LR,File,B,3905,4.10
+Stand-in RL + LR,File,B_busy,390,105.13
+Stand-in RL + LR,File,C,3905,5.12
+Stand-in RL + LR,File,C_busy,390,58.97
+Stand-in RL + LR,File,moving,390,94.87
+Stand-in RL + LR,Twitch,A,1760,36.36
+Stand-in RL + LR,Twitch,ALL,11130,12.94
+Stand-in RL + LR,Twitch,A_busy,390,12.82
+Stand-in RL + LR,Twitch,B,3905,1.28
+Stand-in RL + LR,Twitch,B_busy,390,12.82
+Stand-in RL + LR,Twitch,C,3905,0.77
+Stand-in RL + LR,Twitch,C_busy,390,17.95
+Stand-in RL + LR,Twitch,moving,390,141.03
+Stand-in RL + LR,YouTube,A,1760,5.68
+Stand-in RL + LR,YouTube,ALL,11130,32.35
+Stand-in RL + LR,YouTube,A_busy,390,12.82
+Stand-in RL + LR,YouTube,B,3905,6.66
+Stand-in RL + LR,YouTube,B_busy,390,12.82
+Stand-in RL + LR,YouTube,C,3905,6.91
+Stand-in RL + LR,YouTube,C_busy,390,12.82
+Stand-in RL + LR,YouTube,moving,390,723.08

@@ -1,0 +1,646 @@
+{
+ "frozen": {
+  "KAC full (V3)": {
+   "A": 68.9,
+   "A_busy": 2.6,
+   "B": 1.0,
+   "B_busy": 12.8,
+   "C": 1.8,
+   "C_busy": 3.4,
+   "moving": 53.0,
+   "ALL": 14.4,
+   "A_sd": 11.0,
+   "A_busy_sd": 3.8,
+   "B_sd": 1.4,
+   "B_busy_sd": 4.3,
+   "C_sd": 0.9,
+   "C_busy_sd": 1.9,
+   "moving_sd": 37.2,
+   "ALL_sd": 3.3,
+   "single_caught": 0.523,
+   "burst_caught": 0.618,
+   "auroc_whole": 0.785,
+   "single_caught_A": 0.943,
+   "burst_caught_A": 1.0,
+   "auroc_A": 0.991,
+   "single_caught_B": 0.413,
+   "burst_caught_B": 0.524,
+   "auroc_B": 0.785,
+   "single_caught_C": 0.443,
+   "burst_caught_C": 0.329,
+   "auroc_C": 0.728
+  },
+  "KAC residual-only (V1)": {
+   "A": 51.7,
+   "A_busy": 7.7,
+   "B": 0.2,
+   "B_busy": 15.4,
+   "C": 1.7,
+   "C_busy": 12.0,
+   "moving": 87.2,
+   "ALL": 13.1,
+   "A_sd": 18.6,
+   "A_busy_sd": 4.7,
+   "B_sd": 0.4,
+   "B_busy_sd": 4.9,
+   "C_sd": 0.5,
+   "C_busy_sd": 4.7,
+   "moving_sd": 38.5,
+   "ALL_sd": 2.9,
+   "single_caught": 0.529,
+   "burst_caught": 0.655,
+   "auroc_whole": 0.767,
+   "single_caught_A": 0.929,
+   "burst_caught_A": 0.978,
+   "auroc_A": 0.986,
+   "single_caught_B": 0.426,
+   "burst_caught_B": 0.556,
+   "auroc_B": 0.7,
+   "single_caught_C": 0.452,
+   "burst_caught_C": 0.431,
+   "auroc_C": 0.711
+  },
+  "Stand-in R + LR": {
+   "A": 21.0,
+   "A_busy": 23.9,
+   "B": 151.4,
+   "B_busy": 57.3,
+   "C": 98.8,
+   "C_busy": 47.9,
+   "moving": 653.0,
+   "ALL": 118.5,
+   "A_sd": 4.7,
+   "A_busy_sd": 5.7,
+   "B_sd": 11.2,
+   "B_busy_sd": 27.5,
+   "C_sd": 5.0,
+   "C_busy_sd": 23.9,
+   "moving_sd": 15.5,
+   "ALL_sd": 5.5,
+   "single_caught": 0.692,
+   "burst_caught": 0.713,
+   "auroc_whole": 0.874,
+   "single_caught_A": 0.738,
+   "burst_caught_A": 0.747,
+   "auroc_A": 0.949,
+   "single_caught_B": 0.637,
+   "burst_caught_B": 0.782,
+   "auroc_B": 0.892,
+   "single_caught_C": 0.727,
+   "burst_caught_C": 0.609,
+   "auroc_C": 0.87
+  },
+  "Stand-in RL + LR": {
+   "A": 99.8,
+   "A_busy": 14.5,
+   "B": 4.0,
+   "B_busy": 43.6,
+   "C": 4.3,
+   "C_busy": 29.9,
+   "moving": 319.7,
+   "ALL": 33.0,
+   "A_sd": 6.8,
+   "A_busy_sd": 2.3,
+   "B_sd": 1.2,
+   "B_busy_sd": 19.9,
+   "C_sd": 1.0,
+   "C_busy_sd": 12.5,
+   "moving_sd": 44.7,
+   "ALL_sd": 2.8,
+   "single_caught": 0.533,
+   "burst_caught": 0.655,
+   "auroc_whole": 0.866,
+   "single_caught_A": 0.952,
+   "burst_caught_A": 0.991,
+   "auroc_A": 0.982,
+   "single_caught_B": 0.417,
+   "burst_caught_B": 0.56,
+   "auroc_B": 0.893,
+   "single_caught_C": 0.46,
+   "burst_caught_C": 0.413,
+   "auroc_C": 0.902
+  }
+ },
+ "rolling": {
+  "V3": {
+   "A": 25.9,
+   "A_busy": 0.9,
+   "B": 17.5,
+   "B_busy": 25.6,
+   "C": 14.3,
+   "C_busy": 20.5,
+   "moving": 88.0,
+   "ALL": 20.0,
+   "single_caught": 0.49,
+   "burst_caught": 0.363
+  },
+  "V1": {
+   "A": 23.1,
+   "A_busy": 2.6,
+   "B": 13.3,
+   "B_busy": 66.7,
+   "C": 18.0,
+   "C_busy": 38.5,
+   "moving": 74.4,
+   "ALL": 21.0,
+   "single_caught": 0.496,
+   "burst_caught": 0.322
+  }
+ },
+ "context": {
+  "V3": {
+   "A": 68.9,
+   "A_busy": 7.7,
+   "B": 56.3,
+   "B_busy": 96.6,
+   "C": 18.0,
+   "C_busy": 32.5,
+   "moving": 154.7,
+   "ALL": 47.2,
+   "single_caught": 0.611,
+   "burst_caught": 0.664
+  },
+  "V1": {
+   "A": 51.7,
+   "A_busy": 19.7,
+   "B": 127.5,
+   "B_busy": 243.6,
+   "C": 111.1,
+   "C_busy": 182.9,
+   "moving": 99.1,
+   "ALL": 111.0,
+   "single_caught": 0.589,
+   "burst_caught": 0.687
+  }
+ },
+ "by_load": {
+  "KAC full (V3)|A|busy recording": {
+   "fa_per_1000": 2.6,
+   "sd": 3.8,
+   "n_normal_per_seed": 234.0
+  },
+  "KAC full (V3)|A|normal load, DL PRB use 30% and up": {
+   "fa_per_1000": 118.2,
+   "sd": 16.4,
+   "n_normal_per_seed": 313.0
+  },
+  "KAC full (V3)|A|normal load, DL PRB use under 30%": {
+   "fa_per_1000": 48.2,
+   "sd": 14.3,
+   "n_normal_per_seed": 743.0
+  },
+  "KAC full (V3)|B|busy recording": {
+   "fa_per_1000": 12.8,
+   "sd": 4.3,
+   "n_normal_per_seed": 234.0
+  },
+  "KAC full (V3)|B|normal load, DL PRB use 30% and up": {
+   "fa_per_1000": 0.9,
+   "sd": 0.9,
+   "n_normal_per_seed": 640.0
+  },
+  "KAC full (V3)|B|normal load, DL PRB use under 30%": {
+   "fa_per_1000": 1.1,
+   "sd": 1.8,
+   "n_normal_per_seed": 1703.0
+  },
+  "KAC full (V3)|C|busy recording": {
+   "fa_per_1000": 3.4,
+   "sd": 1.9,
+   "n_normal_per_seed": 234.0
+  },
+  "KAC full (V3)|C|normal load, DL PRB use 30% and up": {
+   "fa_per_1000": 0.9,
+   "sd": 1.9,
+   "n_normal_per_seed": 697.0
+  },
+  "KAC full (V3)|C|normal load, DL PRB use under 30%": {
+   "fa_per_1000": 2.2,
+   "sd": 0.9,
+   "n_normal_per_seed": 1646.0
+  },
+  "KAC full (V3)|moving|normal load, DL PRB use 30% and up": {
+   "fa_per_1000": 44.2,
+   "sd": 28.5,
+   "n_normal_per_seed": 77.0
+  },
+  "KAC full (V3)|moving|normal load, DL PRB use under 30%": {
+   "fa_per_1000": 57.3,
+   "sd": 42.2,
+   "n_normal_per_seed": 157.0
+  },
+  "KAC residual-only (V1)|A|busy recording": {
+   "fa_per_1000": 7.7,
+   "sd": 4.7,
+   "n_normal_per_seed": 234.0
+  },
+  "KAC residual-only (V1)|A|normal load, DL PRB use 30% and up": {
+   "fa_per_1000": 47.9,
+   "sd": 42.6,
+   "n_normal_per_seed": 313.0
+  },
+  "KAC residual-only (V1)|A|normal load, DL PRB use under 30%": {
+   "fa_per_1000": 53.3,
+   "sd": 11.4,
+   "n_normal_per_seed": 743.0
+  },
+  "KAC residual-only (V1)|B|busy recording": {
+   "fa_per_1000": 15.4,
+   "sd": 4.9,
+   "n_normal_per_seed": 234.0
+  },
+  "KAC residual-only (V1)|B|normal load, DL PRB use 30% and up": {
+   "fa_per_1000": 0.3,
+   "sd": 0.7,
+   "n_normal_per_seed": 640.0
+  },
+  "KAC residual-only (V1)|B|normal load, DL PRB use under 30%": {
+   "fa_per_1000": 0.1,
+   "sd": 0.3,
+   "n_normal_per_seed": 1703.0
+  },
+  "KAC residual-only (V1)|C|busy recording": {
+   "fa_per_1000": 12.0,
+   "sd": 4.7,
+   "n_normal_per_seed": 234.0
+  },
+  "KAC residual-only (V1)|C|normal load, DL PRB use 30% and up": {
+   "fa_per_1000": 0.9,
+   "sd": 0.8,
+   "n_normal_per_seed": 697.0
+  },
+  "KAC residual-only (V1)|C|normal load, DL PRB use under 30%": {
+   "fa_per_1000": 2.1,
+   "sd": 0.7,
+   "n_normal_per_seed": 1646.0
+  },
+  "KAC residual-only (V1)|moving|normal load, DL PRB use 30% and up": {
+   "fa_per_1000": 57.1,
+   "sd": 7.1,
+   "n_normal_per_seed": 77.0
+  },
+  "KAC residual-only (V1)|moving|normal load, DL PRB use under 30%": {
+   "fa_per_1000": 101.9,
+   "sd": 54.4,
+   "n_normal_per_seed": 157.0
+  },
+  "Stand-in R + LR|A|busy recording": {
+   "fa_per_1000": 23.9,
+   "sd": 5.7,
+   "n_normal_per_seed": 234.0
+  },
+  "Stand-in R + LR|A|normal load, DL PRB use 30% and up": {
+   "fa_per_1000": 14.7,
+   "sd": 6.6,
+   "n_normal_per_seed": 313.0
+  },
+  "Stand-in R + LR|A|normal load, DL PRB use under 30%": {
+   "fa_per_1000": 23.7,
+   "sd": 6.4,
+   "n_normal_per_seed": 743.0
+  },
+  "Stand-in R + LR|B|busy recording": {
+   "fa_per_1000": 57.3,
+   "sd": 27.5,
+   "n_normal_per_seed": 234.0
+  },
+  "Stand-in R + LR|B|normal load, DL PRB use 30% and up": {
+   "fa_per_1000": 20.6,
+   "sd": 2.0,
+   "n_normal_per_seed": 640.0
+  },
+  "Stand-in R + LR|B|normal load, DL PRB use under 30%": {
+   "fa_per_1000": 200.6,
+   "sd": 15.9,
+   "n_normal_per_seed": 1703.0
+  },
+  "Stand-in R + LR|C|busy recording": {
+   "fa_per_1000": 47.9,
+   "sd": 23.9,
+   "n_normal_per_seed": 234.0
+  },
+  "Stand-in R + LR|C|normal load, DL PRB use 30% and up": {
+   "fa_per_1000": 56.0,
+   "sd": 5.5,
+   "n_normal_per_seed": 697.0
+  },
+  "Stand-in R + LR|C|normal load, DL PRB use under 30%": {
+   "fa_per_1000": 116.9,
+   "sd": 6.1,
+   "n_normal_per_seed": 1646.0
+  },
+  "Stand-in R + LR|moving|normal load, DL PRB use 30% and up": {
+   "fa_per_1000": 366.2,
+   "sd": 46.3,
+   "n_normal_per_seed": 77.0
+  },
+  "Stand-in R + LR|moving|normal load, DL PRB use under 30%": {
+   "fa_per_1000": 793.6,
+   "sd": 3.5,
+   "n_normal_per_seed": 157.0
+  },
+  "Stand-in RL + LR|A|busy recording": {
+   "fa_per_1000": 14.5,
+   "sd": 2.3,
+   "n_normal_per_seed": 234.0
+  },
+  "Stand-in RL + LR|A|normal load, DL PRB use 30% and up": {
+   "fa_per_1000": 200.0,
+   "sd": 34.4,
+   "n_normal_per_seed": 313.0
+  },
+  "Stand-in RL + LR|A|normal load, DL PRB use under 30%": {
+   "fa_per_1000": 57.6,
+   "sd": 10.8,
+   "n_normal_per_seed": 743.0
+  },
+  "Stand-in RL + LR|B|busy recording": {
+   "fa_per_1000": 43.6,
+   "sd": 19.9,
+   "n_normal_per_seed": 234.0
+  },
+  "Stand-in RL + LR|B|normal load, DL PRB use 30% and up": {
+   "fa_per_1000": 3.4,
+   "sd": 2.0,
+   "n_normal_per_seed": 640.0
+  },
+  "Stand-in RL + LR|B|normal load, DL PRB use under 30%": {
+   "fa_per_1000": 4.2,
+   "sd": 1.2,
+   "n_normal_per_seed": 1703.0
+  },
+  "Stand-in RL + LR|C|busy recording": {
+   "fa_per_1000": 29.9,
+   "sd": 12.5,
+   "n_normal_per_seed": 234.0
+  },
+  "Stand-in RL + LR|C|normal load, DL PRB use 30% and up": {
+   "fa_per_1000": 3.2,
+   "sd": 1.9,
+   "n_normal_per_seed": 697.0
+  },
+  "Stand-in RL + LR|C|normal load, DL PRB use under 30%": {
+   "fa_per_1000": 4.7,
+   "sd": 0.8,
+   "n_normal_per_seed": 1646.0
+  },
+  "Stand-in RL + LR|moving|normal load, DL PRB use 30% and up": {
+   "fa_per_1000": 83.1,
+   "sd": 11.6,
+   "n_normal_per_seed": 77.0
+  },
+  "Stand-in RL + LR|moving|normal load, DL PRB use under 30%": {
+   "fa_per_1000": 435.7,
+   "sd": 63.9,
+   "n_normal_per_seed": 157.0
+  }
+ },
+ "by_app": {
+  "KAC full (V3)|File|A": 112.5,
+  "KAC full (V3)|File|ALL": 21.4,
+  "KAC full (V3)|File|A_busy": 2.6,
+  "KAC full (V3)|File|B": 1.3,
+  "KAC full (V3)|File|B_busy": 30.8,
+  "KAC full (V3)|File|C": 1.0,
+  "KAC full (V3)|File|C_busy": 2.6,
+  "KAC full (V3)|File|moving": 43.6,
+  "KAC full (V3)|Twitch|A": 61.9,
+  "KAC full (V3)|Twitch|ALL": 10.2,
+  "KAC full (V3)|Twitch|A_busy": 0.0,
+  "KAC full (V3)|Twitch|B": 0.0,
+  "KAC full (V3)|Twitch|B_busy": 0.0,
+  "KAC full (V3)|Twitch|C": 0.0,
+  "KAC full (V3)|Twitch|C_busy": 0.0,
+  "KAC full (V3)|Twitch|moving": 10.3,
+  "KAC full (V3)|YouTube|A": 32.4,
+  "KAC full (V3)|YouTube|ALL": 11.7,
+  "KAC full (V3)|YouTube|A_busy": 5.1,
+  "KAC full (V3)|YouTube|B": 1.8,
+  "KAC full (V3)|YouTube|B_busy": 7.7,
+  "KAC full (V3)|YouTube|C": 4.4,
+  "KAC full (V3)|YouTube|C_busy": 7.7,
+  "KAC full (V3)|YouTube|moving": 105.1,
+  "KAC residual-only (V1)|File|A": 42.6,
+  "KAC residual-only (V1)|File|ALL": 11.4,
+  "KAC residual-only (V1)|File|A_busy": 10.3,
+  "KAC residual-only (V1)|File|B": 0.5,
+  "KAC residual-only (V1)|File|B_busy": 38.5,
+  "KAC residual-only (V1)|File|C": 1.3,
+  "KAC residual-only (V1)|File|C_busy": 10.3,
+  "KAC residual-only (V1)|File|moving": 56.4,
+  "KAC residual-only (V1)|Twitch|A": 74.4,
+  "KAC residual-only (V1)|Twitch|ALL": 13.1,
+  "KAC residual-only (V1)|Twitch|A_busy": 5.1,
+  "KAC residual-only (V1)|Twitch|B": 0.0,
+  "KAC residual-only (V1)|Twitch|B_busy": 0.0,
+  "KAC residual-only (V1)|Twitch|C": 0.0,
+  "KAC residual-only (V1)|Twitch|C_busy": 15.4,
+  "KAC residual-only (V1)|Twitch|moving": 17.9,
+  "KAC residual-only (V1)|YouTube|A": 38.1,
+  "KAC residual-only (V1)|YouTube|ALL": 14.8,
+  "KAC residual-only (V1)|YouTube|A_busy": 7.7,
+  "KAC residual-only (V1)|YouTube|B": 0.0,
+  "KAC residual-only (V1)|YouTube|B_busy": 7.7,
+  "KAC residual-only (V1)|YouTube|C": 3.8,
+  "KAC residual-only (V1)|YouTube|C_busy": 10.3,
+  "KAC residual-only (V1)|YouTube|moving": 187.2,
+  "Stand-in R + LR|File|A": 20.5,
+  "Stand-in R + LR|File|ALL": 60.6,
+  "Stand-in R + LR|File|A_busy": 30.8,
+  "Stand-in R + LR|File|B": 25.1,
+  "Stand-in R + LR|File|B_busy": 115.4,
+  "Stand-in R + LR|File|C": 76.3,
+  "Stand-in R + LR|File|C_busy": 102.6,
+  "Stand-in R + LR|File|moving": 374.4,
+  "Stand-in R + LR|Twitch|A": 42.0,
+  "Stand-in R + LR|Twitch|ALL": 39.9,
+  "Stand-in R + LR|Twitch|A_busy": 12.8,
+  "Stand-in R + LR|Twitch|B": 12.5,
+  "Stand-in R + LR|Twitch|B_busy": 17.9,
+  "Stand-in R + LR|Twitch|C": 15.9,
+  "Stand-in R + LR|Twitch|C_busy": 17.9,
+  "Stand-in R + LR|Twitch|moving": 615.4,
+  "Stand-in R + LR|YouTube|A": 0.6,
+  "Stand-in R + LR|YouTube|ALL": 255.0,
+  "Stand-in R + LR|YouTube|A_busy": 28.2,
+  "Stand-in R + LR|YouTube|B": 416.6,
+  "Stand-in R + LR|YouTube|B_busy": 38.5,
+  "Stand-in R + LR|YouTube|C": 204.1,
+  "Stand-in R + LR|YouTube|C_busy": 23.1,
+  "Stand-in R + LR|YouTube|moving": 969.2,
+  "Stand-in RL + LR|File|A": 257.4,
+  "Stand-in RL + LR|File|ALL": 53.6,
+  "Stand-in RL + LR|File|A_busy": 17.9,
+  "Stand-in RL + LR|File|B": 4.1,
+  "Stand-in RL + LR|File|B_busy": 105.1,
+  "Stand-in RL + LR|File|C": 5.1,
+  "Stand-in RL + LR|File|C_busy": 59.0,
+  "Stand-in RL + LR|File|moving": 94.9,
+  "Stand-in RL + LR|Twitch|A": 36.4,
+  "Stand-in RL + LR|Twitch|ALL": 12.9,
+  "Stand-in RL + LR|Twitch|A_busy": 12.8,
+  "Stand-in RL + LR|Twitch|B": 1.3,
+  "Stand-in RL + LR|Twitch|B_busy": 12.8,
+  "Stand-in RL + LR|Twitch|C": 0.8,
+  "Stand-in RL + LR|Twitch|C_busy": 17.9,
+  "Stand-in RL + LR|Twitch|moving": 141.0,
+  "Stand-in RL + LR|YouTube|A": 5.7,
+  "Stand-in RL + LR|YouTube|ALL": 32.3,
+  "Stand-in RL + LR|YouTube|A_busy": 12.8,
+  "Stand-in RL + LR|YouTube|B": 6.7,
+  "Stand-in RL + LR|YouTube|B_busy": 12.8,
+  "Stand-in RL + LR|YouTube|C": 6.9,
+  "Stand-in RL + LR|YouTube|C_busy": 12.8,
+  "Stand-in RL + LR|YouTube|moving": 723.1
+ },
+ "stretches": {
+  "KAC full (V3)": {
+   "Zone A, first stretch": 37.9,
+   "Zone A, after the busy break": 100.0,
+   "Zone B, first stretch": 1.0,
+   "Zone B, after the busy break": 1.0,
+   "Zone C, first stretch": 3.4,
+   "Zone C, after the busy break": 0.2
+  },
+  "KAC residual-only (V1)": {
+   "Zone A, first stretch": 36.4,
+   "Zone A, after the busy break": 67.0,
+   "Zone B, first stretch": 0.3,
+   "Zone B, after the busy break": 0.0,
+   "Zone C, first stretch": 2.6,
+   "Zone C, after the busy break": 0.9
+  },
+  "Stand-in R + LR": {
+   "Zone A, first stretch": 23.1,
+   "Zone A, after the busy break": 18.9,
+   "Zone B, first stretch": 162.4,
+   "Zone B, after the busy break": 140.5,
+   "Zone C, first stretch": 106.3,
+   "Zone C, after the busy break": 91.2
+  },
+  "Stand-in RL + LR": {
+   "Zone A, first stretch": 40.9,
+   "Zone A, after the busy break": 158.7,
+   "Zone B, first stretch": 4.1,
+   "Zone B, after the busy break": 3.9,
+   "Zone C, first stretch": 6.2,
+   "Zone C, after the busy break": 2.4
+  }
+ },
+ "text_vs_no_text_by_seed": {
+  "A": {
+   "seeds_V3_lower": 1,
+   "seeds_equal": 0,
+   "n_seeds": 5,
+   "V3_per_seed": [
+    60.6,
+    62.5,
+    66.3,
+    67.2,
+    88.1
+   ],
+   "V1_per_seed": [
+    46.4,
+    83.3,
+    34.1,
+    48.3,
+    46.4
+   ]
+  },
+  "A_busy": {
+   "seeds_V3_lower": 3,
+   "seeds_equal": 2,
+   "n_seeds": 5,
+   "V3_per_seed": [
+    0.0,
+    0.0,
+    8.5,
+    4.3,
+    0.0
+   ],
+   "V1_per_seed": [
+    8.5,
+    12.8,
+    8.5,
+    8.5,
+    0.0
+   ]
+  },
+  "B_busy": {
+   "seeds_V3_lower": 2,
+   "seeds_equal": 1,
+   "n_seeds": 5,
+   "V3_per_seed": [
+    8.5,
+    8.5,
+    17.1,
+    17.1,
+    12.8
+   ],
+   "V1_per_seed": [
+    17.1,
+    21.4,
+    12.8,
+    17.1,
+    8.5
+   ]
+  },
+  "C_busy": {
+   "seeds_V3_lower": 4,
+   "seeds_equal": 1,
+   "n_seeds": 5,
+   "V3_per_seed": [
+    0.0,
+    4.3,
+    4.3,
+    4.3,
+    4.3
+   ],
+   "V1_per_seed": [
+    12.8,
+    12.8,
+    12.8,
+    17.1,
+    4.3
+   ]
+  },
+  "moving": {
+   "seeds_V3_lower": 3,
+   "seeds_equal": 1,
+   "n_seeds": 5,
+   "V3_per_seed": [
+    29.9,
+    21.4,
+    55.6,
+    42.7,
+    115.4
+   ],
+   "V1_per_seed": [
+    145.3,
+    51.3,
+    55.6,
+    81.2,
+    102.6
+   ]
+  },
+  "ALL": {
+   "seeds_V3_lower": 2,
+   "seeds_equal": 0,
+   "n_seeds": 5,
+   "V3_per_seed": [
+    11.2,
+    11.8,
+    15.0,
+    14.5,
+    19.5
+   ],
+   "V1_per_seed": [
+    14.2,
+    17.1,
+    9.1,
+    13.2,
+    12.0
+   ]
+  }
+ }
+}

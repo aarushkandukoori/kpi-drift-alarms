@@ -1,0 +1,4 @@
+chronos-forecasting>=2.3
+torch>=2.4
+transformers>=4.45
+huggingface_hub>=0.25
