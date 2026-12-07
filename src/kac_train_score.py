@@ -84,8 +84,9 @@ def main():
     KA.DEVICE = args.device
     torch.set_num_threads(2)
     if args.device == "mps":
-        # PyTorch's fused attention kernel on Apple GPUs has no dropout, so DistilBERT
-        # uses the plain attention code there (same math as on a CUDA GPU).
+        # PyTorch's fused attention kernel on Apple GPUs refuses dropout when its inputs
+        # need no gradient (DistilBERT's frozen blocks), so DistilBERT uses the plain
+        # attention code there (same math as on a CUDA GPU).
         _load = KA.AutoModel.from_pretrained
         KA.AutoModel.from_pretrained = lambda *a, **k: _load(*a, **{**k, "attn_implementation": "eager"})
 

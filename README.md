@@ -184,8 +184,8 @@ Standard deviations, per-app numbers and the upkeep rules are in `results/kac/` 
   `download_telecomts.py` expects train, validation and test splits that the Hugging Face copy of TelecomTS
   does not have. So KAC was trained here, on the stand-ins' split. TelecomTS chunks overlap (one every 32
   steps), so this also keeps the replay unseen.
-- On an Apple GPU, PyTorch's fused attention has no dropout, so DistilBERT runs its plain attention code
-  (same math).
+- On an Apple GPU, PyTorch's fused attention refuses dropout in DistilBERT's frozen blocks (PyTorch 2.13), so
+  DistilBERT runs its plain attention code (same math).
 - 277 of the 7,965 normal windows have no TelecomTS chunk starting at their first step. They use the nearest
   chunk's description (32 or 64 steps away).
 
